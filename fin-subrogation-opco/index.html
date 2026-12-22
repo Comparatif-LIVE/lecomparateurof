@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fin de la subrogation OPCO : ce qui change pour un OF</title>
+<meta name="description" content="Depuis le 1er octobre 2026, l&#x27;OPCO ne paie plus directement l&#x27;organisme pour beaucoup de dossiers. Nouveau circuit, exceptions, impact sur la trésorerie.">
+<link rel="canonical" href="https://lecomparateurof.fr/fin-subrogation-opco/">
+<style>
+@font-face{font-family:Bricolage;src:url(/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:Instrument;src:url(/fonts/instrument.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--noir:#000;--blanc:#fff;--jaune:#ffd60a;--bleu:#1a3fd6;--gris:#6a6a6a;--trait:#d8d8d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Instrument,Helvetica,Arial,sans-serif;font-size:17.5px;line-height:1.55;color:var(--noir);background:var(--blanc)}
+a{color:var(--bleu)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+.wrap{max-width:920px;margin:0 auto;padding:0 28px}
+p{margin-bottom:14px}
+.site-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px;border-bottom:2px solid var(--noir);flex-wrap:wrap;gap:10px}
+.logo{font-family:Bricolage,sans-serif;font-weight:800;font-size:22px;color:var(--noir);text-decoration:none}
+.logo span{background:var(--jaune);padding:1px 7px;margin-left:4px}
+.nav a{color:var(--noir);font-weight:500;font-size:16px;margin-left:26px;text-decoration:none}
+.nav a:hover,.nav a[aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.hero{padding:34px 0 8px}
+.ariane{font-size:14px;color:var(--gris);margin-bottom:22px}
+.ariane a{color:var(--gris)}
+.etq{display:inline-block;font-family:Bricolage,sans-serif;font-weight:800;font-size:112px;line-height:.85;letter-spacing:-3px;background:var(--jaune);padding:18px 26px 24px 22px;margin-bottom:30px;clip-path:polygon(0 0,100% 0,100% 100%,20px 100%,0 calc(100% - 20px));font-variant-numeric:lining-nums}
+.etq small{display:block;font-family:Instrument,sans-serif;font-weight:600;font-size:15.5px;letter-spacing:0;line-height:1.3;margin-bottom:12px}
+h1{font-family:Bricolage,sans-serif;font-weight:700;font-size:46px;line-height:1.06;letter-spacing:-1px;max-width:18em}
+.hero .sub{font-size:20px;margin-top:16px;max-width:34em}
+.auteur{font-size:15px;color:var(--gris);margin-top:14px}
+h2{font-family:Bricolage,sans-serif;font-weight:700;font-size:33px;line-height:1.1;letter-spacing:-.5px;margin-bottom:10px}
+h3{font-family:Bricolage,sans-serif;font-weight:700;font-size:21px;line-height:1.2;margin:26px 0 6px}
+section,.faq{padding:40px 0}
+section h2:not(:first-child){margin-top:38px}
+section+section,.faq{border-top:1px solid var(--trait)}
+.section-sub{color:var(--gris);margin-bottom:18px}
+.verdict{background:var(--jaune);padding:24px 28px 14px;margin:30px 0 8px;clip-path:polygon(0 0,100% 0,100% 100%,18px 100%,0 calc(100% - 18px));font-size:19px}
+.verdict h2{font-size:24px}
+.verdict a{color:var(--noir);font-weight:700}
+.verdict.profils{background:none;padding:0;clip-path:none;font-size:17.5px;margin-top:36px}
+.verdict.profils h2{font-size:33px}
+.verdict-grid{margin-top:16px;border-top:2px solid var(--noir)}
+.verdict-card{display:grid;grid-template-columns:1fr 200px 120px;grid-template-areas:"label name prix" "detail name prix";align-items:center;column-gap:22px;padding:15px 0;border-bottom:1px solid var(--trait)}
+.verdict-card .label{grid-area:label;font-size:18.5px}
+.verdict-card .detail{grid-area:detail;font-size:15px;color:var(--gris)}
+.verdict-card .name{grid-area:name;font-family:Bricolage,sans-serif;font-weight:700;font-size:25px}
+.verdict-card .name a{color:var(--noir);text-decoration:none}
+.verdict-card .name a:hover{text-decoration:underline}
+.verdict-card .prix,.prix-tag{font-family:Bricolage,sans-serif;font-weight:800;background:var(--jaune);clip-path:polygon(0 0,100% 0,100% 100%,9px 100%,0 calc(100% - 9px));white-space:nowrap;font-variant-numeric:lining-nums}
+.verdict-card .prix{grid-area:prix;justify-self:end;font-size:25px;padding:4px 13px 5px}
+.prix-tag{font-size:20px;padding:5px 13px 6px}
+.prix-tag.prix-nd{background:var(--noir);color:#fff}
+.table-scroll{overflow-x:auto}
+.compare-table,.profile-table{width:100%;border-collapse:collapse;font-size:16.5px}
+.compare-table th,.profile-table th{text-align:left;font-weight:600;font-size:14.5px;color:var(--gris);padding:10px 14px 10px 0;border-bottom:2px solid var(--noir)}
+.compare-table td,.profile-table td{padding:13px 14px 13px 0;border-bottom:1px solid var(--trait);vertical-align:top}
+.name-cell,.profile-table td:nth-child(2){font-family:Bricolage,sans-serif;font-weight:700;font-size:18px}
+.badge{display:inline-block;font-family:Instrument,sans-serif;font-size:12.5px;font-weight:700;background:var(--jaune);padding:1px 7px;margin-left:8px;vertical-align:2px}
+.prix-nd{color:var(--gris)}
+.segment{margin-top:52px;padding-top:18px;border-top:6px solid var(--noir)}
+.segment h2{font-size:40px;letter-spacing:-1px;margin-bottom:6px}
+.segment p{color:var(--gris);max-width:40em}
+.product{padding:30px 0;border-bottom:1px solid var(--trait)}
+.product-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.product h3{font-size:34px;letter-spacing:-.8px;margin:0}
+.pour-qui{font-size:19px;max-width:36em}
+.desc{max-width:42em}
+.grid-pm{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:18px 0 4px}
+.grid-pm .title{font-weight:700;font-size:16px;margin-bottom:6px}
+.grid-pm li{list-style:none;padding:7px 0 7px 22px;border-top:1px solid var(--trait);position:relative;font-size:16.5px}
+.grid-pm li:before{position:absolute;left:0;font-weight:700}
+.col-plus li:before{content:"+"}
+.col-moins li:before{content:"–"}
+.cta{display:inline-block;margin-top:14px;background:var(--bleu);color:#fff;font-weight:700;font-size:16.5px;padding:12px 22px;text-decoration:none}
+.cta:hover{background:var(--noir)}
+.alerte,.terrain{border:2px solid var(--noir);padding:16px 20px;margin:18px 0;font-size:16.5px}
+.alerte .label,.terrain .label{display:block;font-weight:700;margin-bottom:2px}
+.product.alerte{border-bottom:2px solid var(--noir)}
+details{border-bottom:1px solid var(--trait);padding:15px 0}
+summary{cursor:pointer;font-family:Bricolage,sans-serif;font-weight:600;font-size:19.5px;list-style:none;display:flex;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"+";font-weight:800;width:18px;flex-shrink:0}
+details[open] summary:before{content:"–"}
+.answer{margin:8px 0 0 30px;max-width:40em}
+.methode{border:2px solid var(--noir);padding:22px 26px 10px;margin:36px 0}
+.methode h2{font-size:24px}
+.site-footer .wrap{border-top:2px solid var(--noir);padding-top:20px;padding-bottom:48px;font-size:14.5px;color:var(--gris)}
+.site-footer a{color:var(--gris)}
+@media(max-width:700px){
+body{font-size:16.5px}.wrap{padding:0 18px}
+.nav a{margin:0 18px 0 0}
+h1{font-size:32px}.etq{font-size:50px;letter-spacing:-1.5px;white-space:nowrap;padding:14px 18px 18px 16px}.etq small{white-space:normal}
+h2,.verdict.profils h2{font-size:26px}.segment h2{font-size:30px}.product h3{font-size:27px}
+.verdict-card{grid-template-columns:1fr auto;grid-template-areas:"label label" "name prix" "detail detail";row-gap:4px}
+.grid-pm{grid-template-columns:1fr;gap:18px}
+.compare-table,.profile-table{min-width:560px}
+}
+.sommaire{border:2px solid var(--noir);padding:18px 24px 14px;margin:30px 0 0}
+.sommaire strong{font-family:Bricolage,sans-serif;font-size:19px}
+.sommaire ul{list-style:none;margin-top:6px;columns:2;column-gap:32px}
+.sommaire li{padding:4px 0;break-inside:avoid}
+.conclusion p{font-size:19px;max-width:38em}
+.formulaire label{display:block;font-weight:600;margin:16px 0 6px}
+.formulaire input,.formulaire textarea,.formulaire button{display:block}
+.formulaire input,.formulaire textarea{width:100%;max-width:560px;font:inherit;padding:11px 12px;border:2px solid var(--noir);border-radius:0}
+.formulaire button{margin-top:20px;background:var(--bleu);color:#fff;font:inherit;font-weight:700;padding:12px 26px;border:0;cursor:pointer}
+.formulaire button:hover{background:var(--noir)}
+.cache{position:absolute;left:-9999px}
+@media(max-width:700px){.sommaire ul{columns:1}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "/"}, {"@type": "ListItem", "position": 2, "name": "Comparatif", "item": "/logiciel-organisme-formation/"}, {"@type": "ListItem", "position": 3, "name": "Fin de la subrogation OPCO", "item": "/fin-subrogation-opco/"}]}, {"@type": "Article", "headline": "Fin de la subrogation OPCO : ce qui change pour un OF", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@type": "Person", "name": "Lucas"}, "publisher": {"@type": "Organization", "name": "Le Comparateur OF"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "La subrogation OPCO est-elle supprimée ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle n'est plus la règle depuis le 1er octobre 2026 pour une grande partie des dossiers. Elle est maintenue notamment pour l'apprentissage et, chez plusieurs OPCO, pour le plan de développement des compétences des entreprises de moins de 50 salariés financé en totalité."}}, {"@type": "Question", "name": "Quelle date détermine le régime applicable ?", "acceptedAnswer": {"@type": "Answer", "text": "La date de l'accord de prise en charge. Un dossier accepté avant le 1er octobre 2026 reste dans l'ancien circuit, même si la formation a lieu après."}}, {"@type": "Question", "name": "Qui dois-je facturer désormais ?", "acceptedAnswer": {"@type": "Answer", "text": "L'entreprise cliente, pour les dossiers concernés. Elle vous paie, puis demande le remboursement à son OPCO."}}, {"@type": "Question", "name": "L'OPCO rembourse-t-il la TVA à l'entreprise ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, le remboursement se fait sur le montant hors taxes. Si vos formations sont exonérées de TVA, cela ne change rien pour votre client."}}]}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7MYKJWJGR8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-7MYKJWJGR8');
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap"><a href="/" class="logo">Le Comparateur<span>OF</span></a><nav class="nav"><a href="/logiciel-organisme-formation/">Comparatif</a> <a href="/logiciel-formateur-independant/">Indépendants</a> <a href="/editeurs-prix-publics/">Prix</a> <a href="/a-propos/">À propos</a></nav></div></header>
+<div class="hero"><div class="wrap">
+<p class="ariane"><a href="/">Accueil</a> › <a href="/logiciel-organisme-formation/">Comparatif</a> › Fin de la subrogation OPCO</p>
+<h1>Fin de la subrogation OPCO : ce qui change pour un OF</h1>
+<p class="auteur">Par Lucas, responsable des opérations d'un organisme certifié Qualiopi. Mis à jour en décembre 2026.</p>
+</div></div>
+
+<div class="wrap">
+<div class="verdict">
+  <h2>En bref</h2>
+  <p>Depuis le 1er octobre 2026, pour une grande partie des dossiers, votre client paie la formation puis se fait rembourser par son OPCO. Vous n'êtes plus payé par l'OPCO mais par l'entreprise. Les exceptions existent et varient d'un OPCO à l'autre : c'est celui du dossier qui fait foi.</p>
+</div>
+</div>
+
+<div class="wrap">
+<nav class="sommaire" aria-label="Sommaire"><strong>Sur cette page</strong>
+<ul>
+  <li><a href="#ce-qui-a-change-au-1er-octobre-2026">Ce qui a changé au 1er octobre 2026</a></li>
+  <li><a href="#d-ou-vient-ce-changement">D'où vient ce changement</a></li>
+  <li><a href="#les-exceptions-a-connaitre">Les exceptions à connaître</a></li>
+  <li><a href="#ce-que-ca-change-pour-votre-tresorerie">Ce que ça change pour votre trésorerie</a></li>
+  <li><a href="#ce-qu-il-faut-mettre-en-place">Ce qu'il faut mettre en place</a></li>
+  <li><a href="#ce-que-votre-logiciel-doit-savoir-faire">Ce que votre logiciel doit savoir faire</a></li>
+  <li><a href="#questions-frequentes">Questions fréquentes</a></li>
+  <li><a href="#en-resume">En résumé</a></li>
+</ul>
+</nav>
+</div>
+
+<section><div class="wrap">
+  <div class="alerte"><span class="label">À lire avant d'agir</span>Ce guide résume les textes et les pratiques connus au 21 décembre 2026. Il ne remplace ni votre OPCO, ni votre certificateur, ni votre expert-comptable : pour un dossier précis, c'est leur réponse qui fait foi.</div>
+<h2 id="ce-qui-a-change-au-1er-octobre-2026">Ce qui a changé au 1er octobre 2026</h2>
+  <p>La subrogation de paiement permettait à l'OPCO de régler directement l'organisme de formation à la place de l'entreprise. Pour la plupart des dispositifs, ce circuit s'est arrêté.</p>
+  <div class="table-scroll">
+  <table class="compare-table">
+  <thead><tr><th></th><th>Avant</th><th>Depuis le 1er octobre 2026</th></tr></thead>
+  <tbody>
+    <tr><td class="name-cell">Qui vous paie</td><td>L'OPCO</td><td>L'entreprise cliente</td></tr>
+    <tr><td class="name-cell">Qui vous devez facturer</td><td>L'OPCO</td><td>L'entreprise cliente</td></tr>
+    <tr><td class="name-cell">Ce que fait l'OPCO</td><td>Il règle votre facture</td><td>Il rembourse l'entreprise, hors taxes</td></tr>
+    <tr><td class="name-cell">Votre risque</td><td>Les délais de l'OPCO</td><td>La solvabilité et les délais de votre client</td></tr>
+  </tbody>
+  </table>
+  </div>
+  <p>La date qui compte est celle de l'accord de prise en charge, pas celle de la formation ni celle de la facture. Un dossier accepté avant le 1er octobre reste dans l'ancien circuit, même si la formation se déroule en 2027.</p>
+<h2 id="d-ou-vient-ce-changement">D'où vient ce changement</h2>
+  <p>Aucune loi n'a supprimé la subrogation. Le changement vient de la fiscalité : deux rescrits de l'administration, fin 2025 et début 2026, ont considéré que les OPCO étaient assujettis à la TVA, ce qui met fin à un régime dérogatoire dont ils bénéficiaient depuis 2007.</p>
+  <p>Conséquence pratique : le paiement direct de l'organisme par l'OPCO devient l'exception. Comme il s'agit d'une pratique et non d'un texte unique, chaque OPCO a publié ses propres règles.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2 id="les-exceptions-a-connaitre">Les exceptions à connaître</h2>
+  <p>La subrogation n'a pas disparu partout. D'après les informations publiées par plusieurs OPCO, elle est maintenue dans deux grands cas.</p>
+  <div class="table-scroll">
+  <table class="compare-table">
+  <thead><tr><th>Situation</th><th>Subrogation</th></tr></thead>
+  <tbody>
+    <tr><td>Contrats d'apprentissage</td><td>Maintenue</td></tr>
+    <tr><td>Plan de développement des compétences des entreprises de moins de 50 salariés, financé en totalité par l'OPCO</td><td>Maintenue chez plusieurs OPCO</td></tr>
+    <tr><td>Contrats de professionnalisation</td><td>Supprimée pour les nouveaux dossiers</td></tr>
+    <tr><td>Formations de tuteurs et de maîtres d'apprentissage</td><td>Supprimée pour les nouveaux dossiers</td></tr>
+    <tr><td>Actions cofinancées, versements volontaires</td><td>Supprimée pour les nouveaux dossiers</td></tr>
+  </tbody>
+  </table>
+  </div>
+  <p style="font-size:13px;color:#6a6a6a;margin-top:12px">Synthèse des règles publiées par AKTO, l'Afdas et l'OPCO EP, relevées fin 2026. Les règles, les dates et les exceptions peuvent différer d'un OPCO à l'autre.</p>
+  <p>Les CFA sont donc largement épargnés pour l'apprentissage. La vigilance porte sur les contrats de professionnalisation et sur toutes les actions cofinancées.</p>
+  <div class="alerte"><span class="label">La règle à retenir</span>Avant chaque devis, demandez à votre client quel est son OPCO et vérifiez sur le site de cet OPCO si le dispositif garde la subrogation. Ne partez pas du principe que c'est le cas.</div>
+</div></section>
+
+<section><div class="wrap">
+<h2 id="ce-que-ca-change-pour-votre-tresorerie">Ce que ça change pour votre trésorerie</h2>
+  <p>Vous devenez créancier direct de votre client. Trois effets très concrets.</p>
+  <h3>Vous dépendez de sa capacité à payer</h3>
+  <p>Une petite entreprise doit désormais avancer le prix de la formation avant d'être remboursée. Certaines hésiteront, d'autres paieront en retard.</p>
+  <h3>Vous facturez TVA comprise</h3>
+  <p>Si votre prestation est soumise à TVA, l'entreprise la paie, et l'OPCO ne rembourse que le montant hors taxes. Si vos formations sont exonérées, la question ne se pose pas.</p>
+  <h3>Vous gérez plus de factures et de relances</h3>
+  <p>Une facture par entreprise cliente au lieu d'une par OPCO. Davantage d'encaissements à suivre, davantage de relances.</p>
+<h2 id="ce-qu-il-faut-mettre-en-place">Ce qu'il faut mettre en place</h2>
+  <h3>Revoir vos conditions générales de vente</h3>
+  <p>Précisez les délais de paiement, les pénalités de retard et, si vous le souhaitez, un acompte à la commande. Le sujet était secondaire quand l'OPCO payait. Il ne l'est plus.</p>
+  <h3>Aider votre client à se faire rembourser</h3>
+  <p>Fournissez sans attendre les pièces dont il a besoin pour sa demande de remboursement : facture, certificat de réalisation, feuilles d'émargement. Plus il est remboursé vite, plus il recommandera.</p>
+  <h3>Suivre vos encaissements</h3>
+  <p>Tenez un tableau des factures émises, échues et payées. Relancez à date fixe. Prévoyez la marche à suivre en cas d'impayé.</p>
+  <h3>Expliquer le changement dans vos devis</h3>
+  <p>Beaucoup d'entreprises découvrent la règle au moment de payer. Une phrase claire dans le devis évite un litige.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2 id="ce-que-votre-logiciel-doit-savoir-faire">Ce que votre logiciel doit savoir faire</h2>
+  <p>Cette réforme déplace le besoin : moins de portails OPCO, plus de facturation et de recouvrement. Vérifiez quatre points dans votre outil.</p>
+  <div class="table-scroll">
+  <table class="compare-table">
+  <thead><tr><th>Besoin</th><th>Ce qu'il faut vérifier</th></tr></thead>
+  <tbody>
+    <tr><td>Facturer l'entreprise et non l'OPCO</td><td>Le financeur et le payeur peuvent être deux entités différentes sur un même dossier</td></tr>
+    <tr><td>Acomptes</td><td>Le logiciel sait émettre une facture d'acompte puis une facture de solde</td></tr>
+    <tr><td>Suivi des paiements</td><td>Vous voyez d'un coup d'œil ce qui est échu, et vous pouvez relancer</td></tr>
+    <tr><td>Pièces pour le client</td><td>Certificat de réalisation et émargements se téléchargent en un clic</td></tr>
+  </tbody>
+  </table>
+  </div>
+  <p>Les outils avec un vrai suivi commercial et des relances sont mieux armés, comme <a href="/avis-dendreo/">Dendreo</a> ou <a href="/avis-smartof/">SmartOF</a>. Pour un indépendant, un outil simple suffit s'il produit vite les pièces justificatives : voir notre guide <a href="/logiciel-formateur-independant/">pour formateur indépendant</a>.</p>
+</div></section>
+<div class="faq"><div class="wrap">
+  <h2 id="questions-frequentes">Questions fréquentes</h2>
+  <details open><summary>La subrogation OPCO est-elle supprimée ?</summary><p class="answer">Elle n'est plus la règle depuis le 1er octobre 2026 pour une grande partie des dossiers. Elle est maintenue notamment pour l'apprentissage et, chez plusieurs OPCO, pour le plan de développement des compétences des entreprises de moins de 50 salariés financé en totalité.</p></details>
+  <details><summary>Quelle date détermine le régime applicable ?</summary><p class="answer">La date de l'accord de prise en charge. Un dossier accepté avant le 1er octobre 2026 reste dans l'ancien circuit, même si la formation a lieu après.</p></details>
+  <details><summary>Qui dois-je facturer désormais ?</summary><p class="answer">L'entreprise cliente, pour les dossiers concernés. Elle vous paie, puis demande le remboursement à son OPCO.</p></details>
+  <details><summary>L'OPCO rembourse-t-il la TVA à l'entreprise ?</summary><p class="answer">Non, le remboursement se fait sur le montant hors taxes. Si vos formations sont exonérées de TVA, cela ne change rien pour votre client.</p></details>
+</div></div>
+
+<section class="conclusion"><div class="wrap">
+  <h2 id="en-resume">En résumé</h2>
+  <p>La fin de la subrogation ne supprime pas les financements, elle change celui qui vous paie. Vérifiez la règle de l'OPCO de chaque dossier, revoyez vos conditions de paiement et assurez-vous que votre logiciel sait facturer l'entreprise, encaisser un acompte et suivre les relances.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>À lire aussi</h2>
+  <p><a href="/logiciel-organisme-formation/">Retour au comparatif complet</a></p>
+  <p><a href="/facturation-electronique-organisme-formation/">Facturation électronique pour les organismes de formation</a></p>
+  <p><a href="/qualiopi-33-indicateurs/">Qualiopi : les 33 indicateurs</a></p>
+  <p><a href="/avis-dendreo/">Avis Dendreo</a></p>
+</div></section>
+
+<footer class="site-footer"><div class="wrap"><p>© 2027 Le Comparateur OF · <a href="/a-propos/">À propos</a> · <a href="/contact/">Contact</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a></p></div></footer>
+</body>
+</html>
